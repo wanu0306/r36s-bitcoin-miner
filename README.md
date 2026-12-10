@@ -43,9 +43,22 @@ It draws a full-screen pixel-art miner on the handheld's own screen and is contr
 See `LICENSE`. Made by wanu0306 together with Claude (Anthropic) and Gemini (Google).
 You may get it only from the official GitHub link.
 
+## Roadmap
+- Planned: optional VerusCoin (VRSC) mining as an experimental feature in a future update.
+  No promises on timing. VerusHash runs hotter than Bitcoin mining on this handheld.
+
+## Support
+This is a free hobby project and it earns almost nothing, so please don't expect profit.
+If you enjoy it and want to support future updates, you can donate here (thank you!):
+
+- Bitcoin (BTC): `bc1q2r5rkd3xfw8tyqu4et7m9xa8a3s2fdt47x557n`
+- Verus (VRSC): `R9NVxRVwAMCWiVDxtZDtyZvucAS3LuDMRt`
+
 ---
 ## 한국어 요약
 R36S 게임기용 취미 비트코인 솔로 채굴기 v1.0입니다. 설치: `BTC_Miner.sh`와 `btc_miner` 폴더를 `ports`에 복사하고,
 `btc_miner/wallet.txt`의 영어 안내문을 **본인 bc1q 주소로 교체**하세요. 방향키 위/아래로 최대 속도(500~5000)를 조절하고,
 START 또는 SELECT로 종료합니다. 10단계 온도 제어와 배터리/온도 안전 정지가 들어 있습니다.
 처음에는 MAX 500으로 시작해 온도를 지켜보세요. 수익은 사실상 없으니 재미로만 쓰세요.
+
+앞으로 VRSC 채굴을 실험 기능으로 추가할 계획이에요(일정 미정). 마음에 드시면 위 주소로 후원해 주세요. 큰 힘이 됩니다.
