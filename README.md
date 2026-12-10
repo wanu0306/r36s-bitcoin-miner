@@ -48,8 +48,8 @@ You may get it only from the official GitHub link.
   No promises on timing. VerusHash runs hotter than Bitcoin mining on this handheld.
 
 ## Support
-This is a free hobby project and it earns almost nothing, so please don't expect profit.
-If you enjoy it and want to support future updates, you can donate here (thank you!):
+Buy the student dev a cola! 🥤
+This is a free hobby project. If you like it, a small tip is always appreciated:
 
 - Bitcoin (BTC): `bc1q2r5rkd3xfw8tyqu4et7m9xa8a3s2fdt47x557n`
 - Verus (VRSC): `R9NVxRVwAMCWiVDxtZDtyZvucAS3LuDMRt`
@@ -61,4 +61,4 @@ R36S 게임기용 취미 비트코인 솔로 채굴기 v1.0입니다. 설치: `B
 START 또는 SELECT로 종료합니다. 10단계 온도 제어와 배터리/온도 안전 정지가 들어 있습니다.
 처음에는 MAX 500으로 시작해 온도를 지켜보세요. 수익은 사실상 없으니 재미로만 쓰세요.
 
-앞으로 VRSC 채굴을 실험 기능으로 추가할 계획이에요(일정 미정). 마음에 드시면 위 주소로 후원해 주세요. 큰 힘이 됩니다.
+앞으로 VRSC 채굴을 실험 기능으로 추가할 계획이에요(일정 미정). 학생 개발자에게 콜라 한 잔 사주세요! 마음에 드시면 위 주소로 소액 후원해 주시면 감사하겠습니다.
